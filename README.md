@@ -1,5 +1,7 @@
 # photo-asker
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+
 A camera-to-Gemini desktop automation script for **Linux with Niri compositor** (Wayland).
 
 > ⚠️ **Important**: This tool is designed for and tested on **Niri** (a Wayland compositor). The window detection (waiting for Gemini to load) only works on Niri. On other compositors/desktop environments (Sway, Hyprland, KDE, GNOME, X11, etc.), it falls back to fixed timers which may be unreliable.
@@ -113,4 +115,4 @@ binds {
 
 ## License
 
-MIT
+This project is licensed under the [MIT License](LICENSE).
